@@ -317,9 +317,62 @@
 
     .expenses-table-container {
         overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
     }
 
     .expenses-table {
         min-width: 700px;
+    }
+
+    .expense-form {
+        width: 95%;
+        padding: 24px;
+    }
+
+    .expense-form h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .expenses-header h1 {
+        font-size: 24px;
+    }
+
+    .expenses-subtitle {
+        font-size: 13px;
+    }
+
+    .stat-box {
+        padding: 16px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .stat-value {
+        font-size: 20px;
+    }
+
+    .add-expense-btn {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+
+    .expense-form {
+        width: 100%;
+        max-width: 100%;
+        padding: 20px;
+        border-radius: 0;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .cancel-btn,
+    .submit-btn {
+        width: 100%;
     }
 }

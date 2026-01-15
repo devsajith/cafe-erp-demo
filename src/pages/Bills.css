@@ -217,6 +217,12 @@
     font-size: 15px;
 }
 
+.action-buttons {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
 .print-btn {
     padding: 8px 16px;
     background: #001f3f;
@@ -236,6 +242,27 @@
     background: #003366;
     transform: translateY(-1px);
     box-shadow: 0 2px 8px rgba(0, 31, 63, 0.3);
+}
+
+.pay-btn {
+    padding: 8px 16px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.pay-btn:hover {
+    background: #1e8449;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(39, 174, 96, 0.3);
 }
 
 /* Print Preview Modal */
@@ -522,9 +549,148 @@
 
     .bills-table-container {
         overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .bills-table {
+        min-width: 700px;
+    }
+
+    .bills-table th,
+    .bills-table td {
+        padding: 12px 10px;
+        font-size: 13px;
+    }
+
+    .print-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .pay-btn {
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .action-buttons button {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Print Preview Mobile */
+    .print-preview-modal {
+        width: 95%;
+        max-height: 95vh;
+    }
+
+    .preview-header {
+        padding: 16px;
+    }
+
+    .preview-header h2 {
+        font-size: 18px;
+    }
+
+    .bill-preview-content {
+        padding: 20px 16px;
+    }
+
+    .bill-header-section h1 {
+        font-size: 24px;
+    }
+
+    .bill-header-section p {
+        font-size: 14px;
+    }
+
+    .info-row {
+        flex-direction: column;
+        gap: 4px;
+        align-items: flex-start;
+    }
+
+    .info-label,
+    .info-value {
+        font-size: 13px;
+    }
+
+    .items-table th,
+    .items-table td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .total-row {
+        font-size: 13px;
+    }
+
+    .total-row.grand-total {
+        font-size: 16px;
+    }
+
+    .preview-actions {
+        padding: 16px;
+        flex-direction: column;
+    }
+
+    .cancel-btn,
+    .confirm-print-btn {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .bills-header h1 {
+        font-size: 24px;
+    }
+
+    .bills-subtitle {
+        font-size: 13px;
+    }
+
+    .stat-box {
+        padding: 16px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .stat-value {
+        font-size: 20px;
+    }
+
+    .search-input {
+        font-size: 13px;
+        padding: 8px 12px;
+    }
+
+    .filter-tab {
+        padding: 8px 12px;
+        font-size: 13px;
     }
 
     .bills-table {
         min-width: 600px;
+    }
+
+    .print-preview-modal {
+        width: 100%;
+        max-width: 100%;
+        border-radius: 0;
+        max-height: 100vh;
+    }
+
+    .bill-header-section h1 {
+        font-size: 20px;
+    }
+
+    .items-section h3 {
+        font-size: 14px;
     }
 }

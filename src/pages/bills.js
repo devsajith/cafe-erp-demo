@@ -145,12 +145,22 @@ function Bills({ bills, markBillPaid }) {
                     </span>
                   </td>
                   <td>
-                    <button
-                      className="print-btn"
-                      onClick={() => handlePrintBill(bill)}
-                    >
-                      🖨️ Print Bill
-                    </button>
+                    <div className="action-buttons">
+                      <button
+                        className="print-btn"
+                        onClick={() => handlePrintBill(bill)}
+                      >
+                        🖨️ Print
+                      </button>
+                      {bill.status !== "PAID" && (
+                        <button
+                          className="pay-btn"
+                          onClick={() => markBillPaid(bill.id)}
+                        >
+                          ✓ Mark Paid
+                        </button>
+                      )}
+                    </div>
                   </td>
                 </tr>
               ))}

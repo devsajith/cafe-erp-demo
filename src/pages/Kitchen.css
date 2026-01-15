@@ -360,3 +360,40 @@
         min-width: 120px;
     }
 }
+
+@media (max-width: 480px) {
+    .kitchen-header h1 {
+        font-size: 24px;
+    }
+
+    .kitchen-subtitle {
+        font-size: 13px;
+    }
+
+    .stat-box {
+        padding: 16px;
+    }
+
+    .stat-label {
+        font-size: 11px;
+    }
+
+    .stat-value {
+        font-size: 20px;
+    }
+
+    .filter-tab {
+        padding: 8px 12px;
+        font-size: 13px;
+        min-width: 100px;
+    }
+
+    .order-card {
+        padding: 16px;
+    }
+
+    .action-btn {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
